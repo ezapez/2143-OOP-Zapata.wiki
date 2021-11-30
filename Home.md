@@ -1,1 +1,3 @@
-Welcome to the 2143-OOP-Zapata wiki!
+# OOP Terms
+
+## [Abstraction](https://github.com/ezapez/2143-OOP-Zapata/wiki/Abstraction)
