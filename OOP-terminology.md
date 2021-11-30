@@ -13,6 +13,8 @@
 
 ><img src =https://www.sitesbay.com/cpp/images/real-life-example-of-abstraction-in-cpp.png>
 
+
+'''
 class implementAbstraction
 {
     private:
@@ -31,7 +33,7 @@ class implementAbstraction
             cout<<"b = " << b << endl;
         }
 };
-
+'''
 
 
 
