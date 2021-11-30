@@ -13,9 +13,6 @@
 
 ><img src =https://www.sitesbay.com/cpp/images/real-life-example-of-abstraction-in-cpp.png>
 
-#include <iostream>
-using namespace std;
-  
 class implementAbstraction
 {
     private:
@@ -37,14 +34,6 @@ class implementAbstraction
             cout<<"b = " << b << endl;
         }
 };
-  
-int main() 
-{
-    implementAbstraction obj;
-    obj.set(10, 20);
-    obj.display();
-    return 0;
-}
 
 
 
