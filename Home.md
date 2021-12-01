@@ -8,3 +8,5 @@
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class)
 ## Class  Variable
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class-Variable)
+## Composition
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Composition)
