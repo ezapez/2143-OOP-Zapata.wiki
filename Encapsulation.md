@@ -38,3 +38,6 @@ class Encapsulation
         }
 };
 ```
+
+
+[Source](https://www.geeksforgeeks.org/encapsulation-in-c/)
