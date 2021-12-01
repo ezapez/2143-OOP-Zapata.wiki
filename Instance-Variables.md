@@ -4,8 +4,6 @@
 ***
 
 ```
-cpp
-
 struct Request {
 
     static int count1; // variable name is not important
