@@ -19,4 +19,4 @@
 ## Inheritance 
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Inheritance)
 ## Instance Variables 
-> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Instance-Variables/_edit)
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Instance-Variables)
