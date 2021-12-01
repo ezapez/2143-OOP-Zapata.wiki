@@ -10,3 +10,13 @@
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class-Variable)
 ## Composition
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Composition)
+## Constructor
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Constructor)
+## Encapsulation
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Encapsulation)
+## Friends 
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Friend)
+## Inheritance 
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Inheritance)
+## Instance Variables 
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Instance-Variables/_edit)
