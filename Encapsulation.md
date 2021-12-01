@@ -5,7 +5,7 @@
 
 ***
 
-><img src= https://media.geeksforgeeks.org/wp-content/uploads/Encapsulation-in-C-1.jpg>
+![encapsulation](https://www.sitesbay.com/cpp/images/encapsulation-in-cpp.png)
 
 
 ***
