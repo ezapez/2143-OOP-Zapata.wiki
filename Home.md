@@ -5,6 +5,6 @@
 ## Attributes / Properties
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Attributes---Properties)
 ## Class
-[Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class)
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class)
 ## Class  Variable
-[Source](https://en.wikipedia.org/wiki/Class_variable)
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Class-Variable)
