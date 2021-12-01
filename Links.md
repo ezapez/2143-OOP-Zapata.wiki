@@ -7,3 +7,5 @@
 * [Class](https://www.w3schools.com/cpp/cpp_classes.asp)
 ## Class Variable
 * [Class Variable](https://en.wikipedia.org/wiki/Class_variable)
+## Composition
+* [Composition](https://www.learncpp.com/cpp-tutorial/composition/)
