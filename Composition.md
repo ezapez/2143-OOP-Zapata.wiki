@@ -2,6 +2,10 @@
 > Basic term is building complex objects from smaller ones 
 > The main use in c++ is to make it more easier and simple to input complex classes in our class.
 
+***
+![complex to simple](https://romax.co.uk/wp-content/uploads/2020/01/making-simple-880x560.jpg)
+
+
 ```
 class Fraction
 {
