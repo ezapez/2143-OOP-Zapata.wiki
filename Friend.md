@@ -1,6 +1,5 @@
 ## Friend
->Are functions of a class define outside the scope of it. Which have the right to access all the
-> private and protected members of the class.
+> is a keyword that allows another class to access another classes privates. Which gives them access to that classes variables
 
 ***
 
@@ -20,3 +19,4 @@ public:
 };
 ```
 
+[Source](https://www.geeksforgeeks.org/friend-class-function-cpp/)
