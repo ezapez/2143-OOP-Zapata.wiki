@@ -4,7 +4,7 @@
 
 ***
 
-![https://captainjaq.files.wordpress.com/2021/05/signs-of-a-strong-friendship-1.jpg?w=330&h=440](Friends)
+![friends](https://captainjaq.files.wordpress.com/2021/05/signs-of-a-strong-friendship-1.jpg?w=330&h=440)
 
 ***
 ```
