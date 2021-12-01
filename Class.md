@@ -14,4 +14,4 @@ class MyClass {       // The class
 };
 ````
 
-[Sources](https://www.w3schools.com/cpp/cpp_classes.asp)
+[Source](https://www.w3schools.com/cpp/cpp_classes.asp)
