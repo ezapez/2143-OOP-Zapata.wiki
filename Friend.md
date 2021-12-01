@@ -4,7 +4,7 @@
 
 ***
 
-![https://previews.123rf.com/images/cienpies/cienpies1808/cienpies180800163/111920050-happy-friendship-day-greeting-card-friends-doing-high-five-for-special-event-celebration-in-simple-s.jpg](Friends)
+![https://captainjaq.files.wordpress.com/2021/05/signs-of-a-strong-friendship-1.jpg?w=330&h=440](Friends)
 
 ***
 ```
