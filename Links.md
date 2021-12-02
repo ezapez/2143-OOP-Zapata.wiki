@@ -34,6 +34,6 @@
 ## Public/Private/Protected
 * [Public/Private/Protected](https://www.w3schools.com/cpp/cpp_access_specifiers.asp)
 ## Static
-[Static](https://www.geeksforgeeks.org/static-keyword-cpp/)
+* [Static](https://www.geeksforgeeks.org/static-keyword-cpp/)
 ## Virtual
-[Virtual](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
+* [Virtual](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
