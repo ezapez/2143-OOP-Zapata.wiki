@@ -20,4 +20,20 @@
 ## Instance Variables 
 * [Instance  Variables](https://en.wikipedia.org/wiki/Member_variable#:~:text=In%20object%2Doriented%20programming%2C%20a,its%20methods%20(member%20functions).)
 ## Member variable
-* [Source](https://en.wikipedia.org/wiki/Member_variable#:~:text=In%20object%2Doriented%20programming%2C%20a,its%20methods%20(member%20functions).)
+* [Member variable](https://en.wikipedia.org/wiki/Member_variable#:~:text=In%20object%2Doriented%20programming%2C%20a,its%20methods%20(member%20functions).)
+## Method 
+* [Method](https://www.w3schools.com/cpp/cpp_class_methods.asp)
+## Multiple Inheritance
+* [Multiple Inheritance](https://www.geeksforgeeks.org/multiple-inheritance-in-c/)
+## Object
+* [Object](https://www.geeksforgeeks.org/object-oriented-programming-in-cpp/#obj)
+## Overloading 
+* [Overloading](https://www.tutorialspoint.com/cplusplus/cpp_overloading.htm)
+## Polymorphism
+* [Polymorphism](https://www.tutorialspoint.com/cplusplus/cpp_polymorphism.htm)
+## Public/Private/Protected
+* [Public/Private/Protected](https://www.w3schools.com/cpp/cpp_access_specifiers.asp)
+## Static
+[Static](https://www.geeksforgeeks.org/static-keyword-cpp/)
+## Virtual
+[Virtual](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
