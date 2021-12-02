@@ -20,3 +20,21 @@
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Inheritance)
 ## Instance Variables 
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Instance-Variables)
+## Member variable
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Member-Variable)
+## Method
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Method)
+## Multiple Inheritance 
+>[Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Multiple-Inheritance)
+## Object
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Object)
+## Overloading 
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Overloading)
+## Polymorphism
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Polymorphism)
+## Public/Private/Protected
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Public-Private-Protected)
+## Static
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Static)
+## Virtual
+> [Virtual](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
