@@ -12,7 +12,7 @@
 ## Constructor
 * [Constructor](https://www.w3schools.com/cpp/cpp_constructors.asp)
 ## Encapsulation
-*  [Encapsulation](https://github.com/ezapez/2143-OOP-Zapata/wiki/Encapsulation)
+*  [Encapsulation](https://www.geeksforgeeks.org/encapsulation-in-c/)
 ## Friend 
 * [Friend](https://www.geeksforgeeks.org/friend-class-function-cpp/)
 ## Inheritance
