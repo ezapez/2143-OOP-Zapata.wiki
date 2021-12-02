@@ -37,4 +37,4 @@
 ## Static
 > [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Static)
 ## Virtual
-> [Virtual](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
+> [Source](https://github.com/ezapez/2143-OOP-Zapata/wiki/Virtual)
