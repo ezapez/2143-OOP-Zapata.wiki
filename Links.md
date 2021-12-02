@@ -19,3 +19,5 @@
 * [Inheritance](https://www.geeksforgeeks.org/inheritance-in-c/)
 ## Instance Variables 
 * [Instance  Variables](https://en.wikipedia.org/wiki/Member_variable#:~:text=In%20object%2Doriented%20programming%2C%20a,its%20methods%20(member%20functions).)
+## Member variable
+* [Source](https://en.wikipedia.org/wiki/Member_variable#:~:text=In%20object%2Doriented%20programming%2C%20a,its%20methods%20(member%20functions).)
