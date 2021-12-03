@@ -6,7 +6,9 @@
 
 ><img src =https://www.sitesbay.com/cpp/images/real-life-example-of-abstraction-in-cpp.png>
 
-```
+***
+
+```cpp
 class implementAbstraction
 {
     private:
